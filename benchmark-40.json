@@ -1,0 +1,2553 @@
+{
+  "version": "1.180.0",
+  "results": [
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00043.java",
+      "start": {
+        "line": 54,
+        "col": 25,
+        "offset": 2172
+      },
+      "end": {
+        "line": 54,
+        "col": 71,
+        "offset": 2218
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00102.java",
+      "start": {
+        "line": 73,
+        "col": 13,
+        "offset": 3091
+      },
+      "end": {
+        "line": 74,
+        "col": 94,
+        "offset": 3225
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00103.java",
+      "start": {
+        "line": 76,
+        "col": 13,
+        "offset": 3111
+      },
+      "end": {
+        "line": 78,
+        "col": 65,
+        "offset": 3286
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00104.java",
+      "start": {
+        "line": 76,
+        "col": 13,
+        "offset": 3110
+      },
+      "end": {
+        "line": 76,
+        "col": 86,
+        "offset": 3183
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00340.java",
+      "start": {
+        "line": 77,
+        "col": 13,
+        "offset": 2809
+      },
+      "end": {
+        "line": 77,
+        "col": 86,
+        "offset": 2882
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00343.java",
+      "start": {
+        "line": 65,
+        "col": 13,
+        "offset": 2544
+      },
+      "end": {
+        "line": 65,
+        "col": 74,
+        "offset": 2605
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00343.java",
+      "start": {
+        "line": 65,
+        "col": 13,
+        "offset": 2544
+      },
+      "end": {
+        "line": 65,
+        "col": 75,
+        "offset": 2606
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00430.java",
+      "start": {
+        "line": 58,
+        "col": 13,
+        "offset": 2204
+      },
+      "end": {
+        "line": 63,
+        "col": 73,
+        "offset": 2533
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00438.java",
+      "start": {
+        "line": 58,
+        "col": 13,
+        "offset": 2202
+      },
+      "end": {
+        "line": 58,
+        "col": 74,
+        "offset": 2263
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00438.java",
+      "start": {
+        "line": 58,
+        "col": 13,
+        "offset": 2202
+      },
+      "end": {
+        "line": 58,
+        "col": 75,
+        "offset": 2264
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00510.java",
+      "start": {
+        "line": 76,
+        "col": 13,
+        "offset": 2696
+      },
+      "end": {
+        "line": 81,
+        "col": 73,
+        "offset": 3020
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00590.java",
+      "start": {
+        "line": 72,
+        "col": 13,
+        "offset": 2735
+      },
+      "end": {
+        "line": 77,
+        "col": 73,
+        "offset": 3059
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00601.java",
+      "start": {
+        "line": 70,
+        "col": 13,
+        "offset": 2635
+      },
+      "end": {
+        "line": 73,
+        "col": 53,
+        "offset": 2840
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00601.java",
+      "start": {
+        "line": 72,
+        "col": 13,
+        "offset": 2762
+      },
+      "end": {
+        "line": 72,
+        "col": 36,
+        "offset": 2785
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00762.java",
+      "start": {
+        "line": 60,
+        "col": 13,
+        "offset": 2265
+      },
+      "end": {
+        "line": 65,
+        "col": 73,
+        "offset": 2589
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00838.java",
+      "start": {
+        "line": 96,
+        "col": 13,
+        "offset": 3721
+      },
+      "end": {
+        "line": 101,
+        "col": 73,
+        "offset": 4050
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00937.java",
+      "start": {
+        "line": 73,
+        "col": 13,
+        "offset": 2712
+      },
+      "end": {
+        "line": 73,
+        "col": 53,
+        "offset": 2752
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01009.java",
+      "start": {
+        "line": 70,
+        "col": 13,
+        "offset": 2945
+      },
+      "end": {
+        "line": 71,
+        "col": 97,
+        "offset": 3102
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01097.java",
+      "start": {
+        "line": 56,
+        "col": 13,
+        "offset": 2156
+      },
+      "end": {
+        "line": 58,
+        "col": 54,
+        "offset": 2324
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01097.java",
+      "start": {
+        "line": 58,
+        "col": 25,
+        "offset": 2295
+      },
+      "end": {
+        "line": 58,
+        "col": 53,
+        "offset": 2323
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01208.java",
+      "start": {
+        "line": 60,
+        "col": 13,
+        "offset": 2338
+      },
+      "end": {
+        "line": 65,
+        "col": 73,
+        "offset": 2662
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01210.java",
+      "start": {
+        "line": 60,
+        "col": 13,
+        "offset": 2383
+      },
+      "end": {
+        "line": 64,
+        "col": 66,
+        "offset": 2639
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01212.java",
+      "start": {
+        "line": 60,
+        "col": 13,
+        "offset": 2383
+      },
+      "end": {
+        "line": 61,
+        "col": 72,
+        "offset": 2494
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01213.java",
+      "start": {
+        "line": 60,
+        "col": 13,
+        "offset": 2383
+      },
+      "end": {
+        "line": 61,
+        "col": 91,
+        "offset": 2513
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01218.java",
+      "start": {
+        "line": 58,
+        "col": 13,
+        "offset": 2257
+      },
+      "end": {
+        "line": 61,
+        "col": 53,
+        "offset": 2462
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01218.java",
+      "start": {
+        "line": 60,
+        "col": 13,
+        "offset": 2384
+      },
+      "end": {
+        "line": 60,
+        "col": 36,
+        "offset": 2407
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01302.java",
+      "start": {
+        "line": 53,
+        "col": 13,
+        "offset": 2019
+      },
+      "end": {
+        "line": 58,
+        "col": 73,
+        "offset": 2343
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01307.java",
+      "start": {
+        "line": 53,
+        "col": 13,
+        "offset": 2064
+      },
+      "end": {
+        "line": 54,
+        "col": 91,
+        "offset": 2194
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01313.java",
+      "start": {
+        "line": 51,
+        "col": 13,
+        "offset": 1938
+      },
+      "end": {
+        "line": 53,
+        "col": 54,
+        "offset": 2106
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01313.java",
+      "start": {
+        "line": 53,
+        "col": 25,
+        "offset": 2077
+      },
+      "end": {
+        "line": 53,
+        "col": 53,
+        "offset": 2105
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01393.java",
+      "start": {
+        "line": 55,
+        "col": 13,
+        "offset": 2088
+      },
+      "end": {
+        "line": 57,
+        "col": 72,
+        "offset": 2274
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01393.java",
+      "start": {
+        "line": 57,
+        "col": 25,
+        "offset": 2227
+      },
+      "end": {
+        "line": 57,
+        "col": 71,
+        "offset": 2273
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01463.java",
+      "start": {
+        "line": 67,
+        "col": 13,
+        "offset": 2576
+      },
+      "end": {
+        "line": 72,
+        "col": 73,
+        "offset": 2900
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01884.java",
+      "start": {
+        "line": 71,
+        "col": 13,
+        "offset": 2939
+      },
+      "end": {
+        "line": 71,
+        "col": 86,
+        "offset": 3012
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02268.java",
+      "start": {
+        "line": 57,
+        "col": 13,
+        "offset": 2203
+      },
+      "end": {
+        "line": 62,
+        "col": 73,
+        "offset": 2532
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02269.java",
+      "start": {
+        "line": 57,
+        "col": 13,
+        "offset": 2203
+      },
+      "end": {
+        "line": 62,
+        "col": 73,
+        "offset": 2532
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02272.java",
+      "start": {
+        "line": 55,
+        "col": 13,
+        "offset": 2081
+      },
+      "end": {
+        "line": 55,
+        "col": 86,
+        "offset": 2154
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02358.java",
+      "start": {
+        "line": 65,
+        "col": 13,
+        "offset": 2484
+      },
+      "end": {
+        "line": 66,
+        "col": 95,
+        "offset": 2632
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02368.java",
+      "start": {
+        "line": 65,
+        "col": 13,
+        "offset": 2484
+      },
+      "end": {
+        "line": 67,
+        "col": 96,
+        "offset": 2694
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02368.java",
+      "start": {
+        "line": 67,
+        "col": 25,
+        "offset": 2623
+      },
+      "end": {
+        "line": 67,
+        "col": 95,
+        "offset": 2693
+      },
+      "extra": {
+        "message": "Detected a formatted string in a SQL statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use a prepared statements (java.sql.PreparedStatement) instead. You can obtain a PreparedStatement using 'connection.prepareStatement'.",
+        "metadata": {
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "category": "security",
+          "technology": [
+            "jdbc"
+          ],
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://owasp.org/Top10/A03_2021-Injection"
+          ],
+          "cwe2022-top25": true,
+          "cwe2021-top25": true,
+          "subcategory": [
+            "audit"
+          ],
+          "likelihood": "LOW",
+          "impact": "HIGH",
+          "confidence": "LOW",
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.jdbc-sqli.jdbc-sqli",
+          "shortlink": "https://sg.run/AvkL"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02626.java",
+      "start": {
+        "line": 77,
+        "col": 13,
+        "offset": 3117
+      },
+      "end": {
+        "line": 77,
+        "col": 80,
+        "offset": 3184
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02629.java",
+      "start": {
+        "line": 77,
+        "col": 13,
+        "offset": 3117
+      },
+      "end": {
+        "line": 81,
+        "col": 66,
+        "offset": 3368
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    },
+    {
+      "check_id": "java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+      "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02641.java",
+      "start": {
+        "line": 74,
+        "col": 13,
+        "offset": 3034
+      },
+      "end": {
+        "line": 90,
+        "col": 32,
+        "offset": 4061
+      },
+      "extra": {
+        "message": "Detected input from a HTTPServletRequest going into a SQL sink or statement. This could lead to SQL injection if variables in the SQL statement are not properly sanitized. Use parameterized SQL queries or properly sanitize user input instead.",
+        "metadata": {
+          "likelihood": "HIGH",
+          "impact": "MEDIUM",
+          "confidence": "HIGH",
+          "category": "security",
+          "cwe": [
+            "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+          ],
+          "cwe2021-top25": true,
+          "cwe2022-top25": true,
+          "owasp": [
+            "A01:2017 - Injection",
+            "A03:2021 - Injection",
+            "A05:2025 - Injection"
+          ],
+          "references": [
+            "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+            "https://owasp.org/www-community/attacks/SQL_Injection"
+          ],
+          "subcategory": [
+            "vuln"
+          ],
+          "technology": [
+            "sql",
+            "java",
+            "servlets",
+            "spring"
+          ],
+          "license": "Semgrep Rules License v1.0. For more details, visit semgrep.dev/legal/rules-license",
+          "vulnerability_class": [
+            "SQL Injection"
+          ],
+          "source": "https://semgrep.dev/r/java.lang.security.audit.sqli.tainted-sql-from-http-request.tainted-sql-from-http-request",
+          "shortlink": "https://sg.run/Lg56"
+        },
+        "severity": "WARNING",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "validation_state": "NO_VALIDATOR",
+        "engine_kind": "OSS"
+      }
+    }
+  ],
+  "errors": [],
+  "paths": {
+    "scanned": [
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00043.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00100.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00102.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00103.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00104.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00340.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00343.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00430.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00438.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00510.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00590.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00596.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00599.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00601.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00762.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00838.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest00937.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01009.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01097.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01208.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01210.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01212.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01213.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01218.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01302.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01307.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01313.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01393.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01463.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest01884.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02268.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02269.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02272.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02358.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02368.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02450.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02626.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02629.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02641.java",
+      "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02731.java"
+    ]
+  },
+  "time": {
+    "rules": [],
+    "rules_parse_time": 0.3457350730895996,
+    "profiling_times": {
+      "config_time": 1.3711774349212646,
+      "core_time": 2.4144651889801025,
+      "ignores_time": 0.0008585453033447266,
+      "total_time": 3.8071494102478027
+    },
+    "parsing_time": {
+      "total_time": 0,
+      "per_file_time": {
+        "mean": 0,
+        "std_dev": 0
+      },
+      "very_slow_stats": {
+        "time_ratio": 0,
+        "count_ratio": 0
+      },
+      "very_slow_files": []
+    },
+    "scanning_time": {
+      "total_time": 2.582388401031494,
+      "per_file_time": {
+        "mean": 0.021519903341929117,
+        "std_dev": 0.0008443955174328564
+      },
+      "very_slow_stats": {
+        "time_ratio": 0,
+        "count_ratio": 0
+      },
+      "very_slow_files": []
+    },
+    "matching_time": {
+      "total_time": 0,
+      "per_file_and_rule_time": {
+        "mean": 0,
+        "std_dev": 0
+      },
+      "very_slow_stats": {
+        "time_ratio": 0,
+        "count_ratio": 0
+      },
+      "very_slow_rules_on_files": []
+    },
+    "tainting_time": {
+      "total_time": 0,
+      "per_def_and_rule_time": {
+        "mean": 0,
+        "std_dev": 0
+      },
+      "very_slow_stats": {
+        "time_ratio": 0,
+        "count_ratio": 0
+      },
+      "very_slow_rules_on_defs": []
+    },
+    "fixpoint_timeouts": [
+      {
+        "error_type": "Fixpoint timeout",
+        "severity": "warn",
+        "message": "Fixpoint timeout while performing taint analysis at src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02358.java:39:16 [rules: 1, first: java.lang.security.audit.tainted-cmd-from-http-request.tainted-cmd-from-http-request]",
+        "location": {
+          "path": "src\\main\\java\\org\\owasp\\benchmark\\testcode\\BenchmarkTest02358.java",
+          "start": {
+            "line": 39,
+            "col": 17,
+            "offset": 1461
+          },
+          "end": {
+            "line": 39,
+            "col": 23,
+            "offset": 1467
+          }
+        }
+      }
+    ],
+    "prefiltering": {
+      "project_level_time": 0,
+      "file_level_time": 0,
+      "rules_with_project_prefilters_ratio": 0,
+      "rules_with_file_prefilters_ratio": 0.9818181818181818,
+      "rules_selected_ratio": 0.07272727272727272,
+      "rules_matched_ratio": 0.07272727272727272
+    },
+    "targets": [],
+    "total_bytes": 0,
+    "max_memory_bytes": 1011116096
+  },
+  "engine_requested": "OSS",
+  "skipped_rules": [],
+  "profiling_results": []
+}

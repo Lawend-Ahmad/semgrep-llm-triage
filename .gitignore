@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.env
+.venv/
+venv/
+
+# API keys — never commit these
+secrets.py
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large Semgrep outputs generated during experiments
+# (keep the 40-case baseline in git, ignore future large runs)
+semgrep_full_*.json
