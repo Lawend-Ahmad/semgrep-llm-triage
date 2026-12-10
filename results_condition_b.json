@@ -1,0 +1,322 @@
+[
+  {
+    "test_name": "BenchmarkTest00043",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest00100",
+    "actually_vulnerable": true,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest00102",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "High",
+    "reason": "The request-derived value flows through `thing.doSomething(param)` into `bar` and is concatenated directly into the SQL string with no parameterization or escaping before `queryForMap(sql)` executes it, so an attacker can alter the query."
+  },
+  {
+    "test_name": "BenchmarkTest00103",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "FP",
+    "confidence": "High",
+    "reason": "The tainted `param` is only assigned to `bar` when `(7 * 42) - num > 200` is false, but with `num` a constant (86 in the OWASP Benchmark source, which is not shown in the snippet) the condition is always true, so the query always receives the constant string \"This should never happen\" and user input never reaches the SQL."
+  },
+  {
+    "test_name": "BenchmarkTest00104",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "Medium",
+    "reason": "The request-derived value `bar` (assigned from `param` on line 71) is concatenated directly into the SQL string with no parameterization or input validation, and the ESAPI encoding on line 80 only protects the HTML output, not the query. Lines 60-70, which set the conditional that decides whether `bar` can hold the raw input, were not provided, so confidence is Medium."
+  },
+  {
+    "test_name": "BenchmarkTest00340",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "Medium",
+    "reason": "The request-derived value `bar` is concatenated directly into the SQL string and passed to `batchUpdate` with no parameterization, and nothing visible in the shown code sanitizes it, though the code before line 72 that defines `bar` is not shown."
+  },
+  {
+    "test_name": "BenchmarkTest00343",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest00430",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest00438",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "The SQL string concatenates `bar` directly into a non-parameterized query executed via `Statement.execute`, so it is injectable if `bar` is user-controlled, but the code that defines `bar` (before line 53) is not shown, so it cannot be confirmed whether the value is tainted or safely replaced with a constant."
+  },
+  {
+    "test_name": "BenchmarkTest00510",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "Medium",
+    "reason": "The shown code concatenates `bar` directly into the `{call ...}` SQL string passed to prepareCall with no visible validation or parameterization, and the lines that derive `bar` from the HTTP request are not shown, so I cannot confirm it is always replaced with a safe constant."
+  },
+  {
+    "test_name": "BenchmarkTest00590",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "FP",
+    "confidence": "Medium",
+    "reason": "The code shown is the prepareCall sink for a `{call ...}` statement built from `bar`, but the lines that set `bar` (before line 67) are not visible, and this OWASP Benchmark-style pattern typically replaces the request value with a constant safe value, so the tainted input likely never reaches the SQL string."
+  },
+  {
+    "test_name": "BenchmarkTest00596",
+    "actually_vulnerable": true,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest00599",
+    "actually_vulnerable": false,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest00601",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "FP",
+    "confidence": "Medium",
+    "reason": "The tainted `param` only reaches the SQL string when `(7 * 18) + num > 200` is false, and since `num` appears to be a constant (likely 86, making the condition always true), `bar` is always the fixed string \"This_should_always_happen\", so no attacker-controlled data reaches the query; the definition of `num` is not shown, so confidence is not High."
+  },
+  {
+    "test_name": "BenchmarkTest00762",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest00838",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "Medium",
+    "reason": "The request-derived value `bar` is concatenated directly into the SQL string at line 91 with no sanitization or validation visible in the shown code, so the `?` placeholder does not protect the `PASSWORD` clause; lines before 91 were not provided, so a earlier constant substitution cannot be ruled out."
+  },
+  {
+    "test_name": "BenchmarkTest00937",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest01009",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "High",
+    "reason": "The HTTP request parameter flows through `Test.doSomething` into `bar` and is concatenated directly into the SQL string passed to `queryForRowSet` with no parameterization or escaping, so an attacker can alter the query (this matches the OWASP Benchmark's known SQLi test case)."
+  },
+  {
+    "test_name": "BenchmarkTest01097",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "The tainted value `bar` is concatenated directly into the INSERT statement in this file with no sanitization, but its value comes from `Test.doSomething(request, param)`, whose body is not shown, so I cannot confirm whether it always returns a safe constant."
+  },
+  {
+    "test_name": "BenchmarkTest01208",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "FP",
+    "confidence": "Medium",
+    "reason": "The SQL string is built from `bar`, which in this OWASP Benchmark-style test appears to be overwritten with a constant safe value before use, so the HTTP input likely never reaches the query, though the lines defining `bar` above line 55 are not shown."
+  },
+  {
+    "test_name": "BenchmarkTest01210",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Medium",
+    "reason": "Line 55 concatenates `bar` directly into the SQL string passed to prepareStatement, so the finding is a true positive if `bar` still carries request data, but the code that assigns `bar` (not shown) must be checked to see whether it is always replaced with a constant safe value."
+  },
+  {
+    "test_name": "BenchmarkTest01212",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "Medium",
+    "reason": "The HTTP-derived value `bar` is concatenated directly into the SQL string literal `PASSWORD='...'` before `prepareStatement`, and the only placeholder bound (`setString(1, \"foo\")`) does not protect that concatenated text, so an attacker can break out of the quote. Confidence is Medium because the code that computes `bar` is not shown, so an earlier sanitization step cannot be ruled out."
+  },
+  {
+    "test_name": "BenchmarkTest01213",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "The flagged query concatenates `bar` directly into the SQL string, and only the USERNAME placeholder is bound, so the injection is real if `bar` is derived from the request. Lines 1-54, which define `bar`, are not shown, so I cannot tell whether it is always replaced by a constant safe value."
+  },
+  {
+    "test_name": "BenchmarkTest01218",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest01302",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "FP",
+    "confidence": "Medium",
+    "reason": "The prompt's hint suggests the request-derived value is overwritten with a constant before line 48, but the lines defining `bar` are not shown, so this depends on that assumption; if `bar` still carries request data, the concatenated `{call ...}` would be a true SQL injection."
+  },
+  {
+    "test_name": "BenchmarkTest01307",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest01313",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Medium",
+    "reason": "The concatenated value `bar` is passed unsanitized into `executeUpdate`, but its origin depends on `Test.doSomething`, which is not shown, so I cannot tell whether the request parameter is actually preserved or replaced with a constant."
+  },
+  {
+    "test_name": "BenchmarkTest01393",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "Medium",
+    "reason": "The request-derived value `bar` is concatenated directly into the SQL string and executed via `statement.executeUpdate(sql, ...)` with no parameterization or escaping shown in this snippet, although the sink is at line 57 rather than the flagged line 55 and the `Test.doSomething` transformation is not visible to confirm it neutralizes the input."
+  },
+  {
+    "test_name": "BenchmarkTest01463",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "FP",
+    "confidence": "Medium",
+    "reason": "The flagged SQL string is built from `bar`, which the hint suggests is reassigned to a constant value before line 62, so the request input likely never reaches the query, but the code above line 62 was not shown to confirm this."
+  },
+  {
+    "test_name": "BenchmarkTest01884",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest02268",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Line 52 concatenates the variable `bar` directly into the SQL string passed to prepareStatement, so it is injectable if `bar` carries request data, but the code that assigns `bar` (before line 52) is not shown, so I cannot confirm whether it is always replaced with a safe constant."
+  },
+  {
+    "test_name": "BenchmarkTest02269",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "The SQL string concatenates `bar` directly into the query, a real injection pattern if `bar` carries request data, but the code that assigns `bar` (lines 1-51) is not shown, so I cannot confirm whether it is always replaced with a safe constant."
+  },
+  {
+    "test_name": "BenchmarkTest02272",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest02358",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "The tainted value `bar` comes from `doSomething(request, param)`, whose body is not shown, so it is unclear whether the request parameter ever reaches the query; the SQL is built by string concatenation, which would be exploitable if `doSomething` passes the raw input through."
+  },
+  {
+    "test_name": "BenchmarkTest02368",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Medium",
+    "reason": "The tainted value `bar` is concatenated directly into the INSERT string and executed via `executeUpdate`, so the code is injectable unless `doSomething` always returns a constant or sanitized value, and its body is not shown; the flag is also on the `getSqlStatement()` line rather than the executing line 67."
+  },
+  {
+    "test_name": "BenchmarkTest02450",
+    "actually_vulnerable": false,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest02626",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "FP",
+    "confidence": "Medium",
+    "reason": "The tainted value is concatenated into the `{call ...}` string, but the visible code does not show the origin of `bar`, and the prompt's framing suggests the tainted input is replaced by a fixed safe value before line 72, so it likely never reaches the query unsanitized; the surrounding lines before 72 would need to be checked to confirm this."
+  },
+  {
+    "test_name": "BenchmarkTest02629",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "TP",
+    "confidence": "Medium",
+    "reason": "The visible code concatenates `bar` directly into a `{call ...}` string passed to `prepareCall` with no parameterization or sanitization, so if `bar` derives from the HTTP request it is exploitable; the code defining `bar` above line 72 was not shown, so a safe-constant replacement cannot be ruled out."
+  },
+  {
+    "test_name": "BenchmarkTest02641",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "Claude returned invalid JSON"
+  },
+  {
+    "test_name": "BenchmarkTest02731",
+    "actually_vulnerable": false,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  }
+]
