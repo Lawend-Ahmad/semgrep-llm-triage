@@ -1,0 +1,322 @@
+[
+  {
+    "test_name": "BenchmarkTest00043",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00100",
+    "actually_vulnerable": true,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest00102",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00103",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00104",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00340",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00343",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00430",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00438",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00510",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00590",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00596",
+    "actually_vulnerable": true,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest00599",
+    "actually_vulnerable": false,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest00601",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00762",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00838",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest00937",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01009",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01097",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01208",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01210",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01212",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01213",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01218",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01302",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01307",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01313",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01393",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01463",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest01884",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02268",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02269",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02272",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02358",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02368",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02450",
+    "actually_vulnerable": false,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  },
+  {
+    "test_name": "BenchmarkTest02626",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02629",
+    "actually_vulnerable": false,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02641",
+    "actually_vulnerable": true,
+    "semgrep_flagged": true,
+    "claude_verdict": "Uncertain",
+    "confidence": "Low",
+    "reason": "API error: Messages.create() got an unexpected keyword argument 'temperature'"
+  },
+  {
+    "test_name": "BenchmarkTest02731",
+    "actually_vulnerable": false,
+    "semgrep_flagged": false,
+    "claude_verdict": "No finding",
+    "confidence": "N/A",
+    "reason": "Semgrep did not flag this case"
+  }
+]
