@@ -71,12 +71,11 @@ def ask_claude(prompt):
     try:
         response = client.messages.create(
             model="claude-haiku-5-5",
-            max_tokens=200,
-            temperature=0,
+            max_tokens=4096,
             messages=[{"role": "user", "content": prompt}]
         )
 
-        raw = response.content[0].text.strip()
+        raw = next(block.text for block in response.content if hasattr(block, "text")).strip()
         result = json.loads(raw)
 
         if result.get("verdict") not in ("TP", "FP", "Uncertain"):
