@@ -50,7 +50,7 @@ Semgrep has high recall (catches most real vulnerabilities) but low precision (m
 - Python 3.10+
 - [Semgrep](https://semgrep.dev) (`pip install semgrep`)
 - [OWASP Java Benchmark v1.2](https://github.com/OWASP-Benchmark/BenchmarkJava) (place in `../BenchmarkJava/`)
-- LLM API key (see `secrets.py.example` — not included in this repo)
+- LLM API key (not included in this repo)
 
 ## Setup
 
