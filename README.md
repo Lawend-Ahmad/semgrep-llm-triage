@@ -56,7 +56,7 @@ Semgrep has high recall (catches most real vulnerabilities) but low precision (m
 
 ```bash
 # Clone this repo
-git clone https://github.com/<your-username>/semgrep-llm-triage.git
+git clone https://github.com/Lawend-Ahmad/semgrep-llm-triage.git
 cd semgrep-llm-triage
 
 # Install Python dependencies
@@ -68,7 +68,7 @@ python evaluate_pilot.py
 
 ## Status
 
-- [x] Semgrep baseline evaluation (40 cases)
+- [ ] Semgrep baseline evaluation (40 cases)
 - [ ] Expand dataset to all 504 CWE-89 cases
 - [ ] Build LLM triage pipeline (Condition A — warning only)
 - [ ] Build code context extraction (Condition B — warning + code)
